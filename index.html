@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rolls-Royce — The Pinnacle of Motoring</title>
+<link rel="preload" as="image" href="assets/hero_phantom.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#060606;
+    --gold:#c8a35a;
+    --gold-light:#f2e2bc;
+    --gold-deep:#8f6f33;
+    --text:#ece7db;
+    --muted:#9b9483;
+    --line:rgba(200,163,90,.2);
+    --pad:clamp(20px,5vw,72px);
+    --display:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+    --sans:'Jost',Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
+  }
+
+  *,*::before,*::after{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{scrollbar-width:none;background:#060606}
+  html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
+  body{
+    background:var(--ink);
+    color:var(--text);
+    font-family:var(--sans);
+    font-weight:300;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+  }
+  ::selection{background:var(--gold);color:#0a0a0a}
+
+  /* lenis */
+  html.lenis,html.lenis body{height:auto}
+  .lenis.lenis-smooth{scroll-behavior:auto !important}
+  .lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+  .lenis.lenis-stopped{overflow:hidden}
+
+  /* ---------- fixed chrome ---------- */
+  .progress{
+    position:fixed;top:0;left:0;height:2px;width:100%;z-index:60;
+    background:linear-gradient(90deg,var(--gold-deep),var(--gold-light) 50%,var(--gold));
+    transform:scaleX(0);transform-origin:0 50%;pointer-events:none;
+  }
+  .grain{
+    position:fixed;inset:0;z-index:55;pointer-events:none;opacity:.16;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* ---------- animated background ---------- */
+  .bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#070706}
+  .bg-layer{position:absolute;inset:-25%;will-change:transform}
+  .bg-photo{
+    inset:-14%;
+    background:#0a0908 url('assets/hero_phantom.jpg') 96% 42%/118% auto no-repeat;
+    filter:saturate(.92) contrast(1.08) brightness(.92);
+  }
+  .bg-shade{
+    position:absolute;inset:0;
+    background:
+      linear-gradient(90deg, rgba(5,5,4,.96) 0%, rgba(5,5,4,.9) 24%, rgba(6,6,5,.42) 52%, rgba(6,6,5,.28) 74%, rgba(5,5,4,.58) 100%),
+      linear-gradient(180deg, rgba(5,5,4,.985) 0%, rgba(5,5,4,.93) 20%, rgba(5,5,4,.66) 31%, rgba(5,5,4,.28) 44%, rgba(5,5,4,.2) 58%, rgba(5,5,4,.5) 74%, rgba(4,4,4,.92) 92%, #060606 100%);
+  }
+  .bg-glow{
+    background:
+      radial-gradient(46vmax 40vmax at 70% 30%, rgba(200,163,90,.15), transparent 62%),
+      radial-gradient(40vmax 34vmax at 16% 84%, rgba(120,90,40,.14), transparent 60%);
+  }
+  .bg-beam{
+    background:linear-gradient(115deg,transparent 36%,rgba(214,180,110,.08) 50%,transparent 64%);
+    filter:blur(34px);mix-blend-mode:screen;
+  }
+  .bg-lines{
+    background-image:linear-gradient(90deg, rgba(200,163,90,.11) 1px, transparent 1px);
+    background-size:140px 100%;
+    -webkit-mask-image:radial-gradient(70% 62% at 60% 35%, #000 0%, transparent 76%);
+    mask-image:radial-gradient(70% 62% at 60% 35%, #000 0%, transparent 76%);
+  }
+  .bg-ring{display:grid;place-items:center}
+  .ring{
+    position:relative;border-radius:50%;
+    border:1px solid rgba(200,163,90,.16);
+    animation:spin 120s linear infinite;
+  }
+  .ring::before{
+    content:"";position:absolute;inset:7%;border-radius:50%;
+    border:1px dashed rgba(200,163,90,.12);
+  }
+  .ring::after{
+    content:"";position:absolute;inset:-1px;border-radius:50%;
+    background:conic-gradient(from 0deg, transparent 0 60%, rgba(236,214,168,.6) 84%, transparent 100%);
+    -webkit-mask:radial-gradient(closest-side, transparent calc(100% - 2px), #000 calc(100% - 1px));
+    mask:radial-gradient(closest-side, transparent calc(100% - 2px), #000 calc(100% - 1px));
+  }
+  .ring--a{
+    width:min(74vmax,1040px);aspect-ratio:1;
+    box-shadow:0 0 150px rgba(200,163,90,.05), inset 0 0 140px rgba(200,163,90,.05);
+  }
+  .ring--b{
+    width:min(46vmax,640px);aspect-ratio:1;
+    margin-left:26vw;margin-top:8vh;
+    border-color:rgba(200,163,90,.11);
+    animation-duration:80s;animation-direction:reverse;
+  }
+  .bg-dust span{
+    position:absolute;border-radius:50%;
+    background:radial-gradient(circle,#f3e0b6,rgba(200,163,90,.4));
+    box-shadow:0 0 10px rgba(230,200,140,.55);
+    animation:floaty linear infinite;
+  }
+  .bg-vignette{
+    position:absolute;inset:0;
+    background:radial-gradient(120% 95% at 50% 38%, transparent 52%, rgba(0,0,0,.62) 100%);
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes floaty{
+    0%{transform:translate3d(0,0,0)}
+    50%{transform:translate3d(18px,-26px,0)}
+    100%{transform:translate3d(0,0,0)}
+  }
+
+  /* ---------- page wrapper ---------- */
+  #wrap{position:relative;z-index:1}
+
+  /* ---------- nav ---------- */
+  .nav{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    display:flex;align-items:center;justify-content:space-between;gap:20px;
+    padding:24px var(--pad);
+    transition:padding .4s ease, background .4s ease, border-color .4s ease;
+    border-bottom:1px solid transparent;
+  }
+  .nav.is-scrolled{
+    padding:14px var(--pad);
+    background:rgba(8,7,6,.72);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    border-bottom-color:var(--line);
+  }
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--text)}
+  .brand-mark{
+    display:grid;place-items:center;width:40px;height:40px;flex:none;
+    border:1px solid rgba(200,163,90,.7);border-radius:2px;
+    font-family:var(--display);font-size:17px;font-weight:500;letter-spacing:.06em;
+    color:var(--gold-light);
+  }
+  .brand-name{
+    font-family:var(--display);font-size:19px;font-weight:500;
+    letter-spacing:.3em;text-transform:uppercase;white-space:nowrap;
+  }
+  .nav-links{display:flex;gap:clamp(18px,3vw,40px)}
+  .nav-links a{
+    color:var(--muted);text-decoration:none;font-size:11px;font-weight:400;
+    letter-spacing:.26em;text-transform:uppercase;position:relative;padding:6px 0;
+    transition:color .3s ease;
+  }
+  .nav-links a::after{
+    content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;
+    background:linear-gradient(90deg,var(--gold),transparent);
+    transform:scaleX(0);transform-origin:left;
+    transition:transform .45s cubic-bezier(.2,.8,.2,1);
+  }
+  .nav-links a:hover{color:var(--text)}
+  .nav-links a:hover::after{transform:scaleX(1)}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:15px 28px;border-radius:2px;cursor:pointer;
+    font-family:var(--sans);font-size:11px;font-weight:400;letter-spacing:.26em;
+    text-transform:uppercase;text-decoration:none;white-space:nowrap;
+    border:1px solid transparent;
+    transition:transform .4s cubic-bezier(.2,.8,.2,1), box-shadow .4s ease, border-color .4s ease, background .4s ease;
+  }
+  .btn--gold{
+    background:linear-gradient(135deg,#eed9aa,#c8a35a 46%,#8f6f33);
+    color:#151007;font-weight:500;
+    box-shadow:0 12px 34px -14px rgba(200,163,90,.6);
+  }
+  .btn--gold:hover{transform:translateY(-2px);box-shadow:0 20px 44px -14px rgba(200,163,90,.75)}
+  .btn--ghost{
+    border-color:var(--line);color:var(--gold-light);background:rgba(200,163,90,.04);
+  }
+  .btn--ghost:hover{border-color:var(--gold);background:rgba(200,163,90,.1)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;min-height:100vh;
+    display:flex;flex-direction:column;justify-content:center;
+    padding:150px var(--pad) 110px;
+  }
+  .hero-inner{will-change:transform,opacity}
+  .eyebrow{
+    margin:0 0 30px;display:flex;align-items:center;gap:16px;
+    font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);
+  }
+  .eyebrow::before{content:"";width:48px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+  .hero-title{
+    margin:0;font-family:var(--display);font-weight:500;
+    font-size:clamp(4rem,min(13.5vw,19vh),12rem);line-height:.82;letter-spacing:.015em;
+    text-transform:uppercase;
+    text-shadow:0 20px 60px rgba(0,0,0,.55);
+  }
+  .line{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
+  .word{display:inline-block;animation:rise 1.25s cubic-bezier(.16,.84,.24,1) both}
+  .line + .line .word{animation-delay:.12s}
+  .word--gold{
+    background:linear-gradient(100deg,#f6e7c4 0%,#d9b672 38%,#a07c3a 70%,#e8cf9c 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 0 34px rgba(200,163,90,.25));
+  }
+  @keyframes rise{from{transform:translateY(106%)}to{transform:translateY(0)}}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+  .fade-up{animation:fadeUp 1s cubic-bezier(.2,.8,.2,1) both}
+
+  .hero-sub{
+    margin:34px 0 42px;max-width:46ch;
+    font-size:clamp(1rem,1.5vw,1.2rem);font-weight:300;
+    letter-spacing:.05em;line-height:1.75;color:#b6af9d;
+    text-shadow:0 2px 20px rgba(0,0,0,.8);
+  }
+  .hero-sub em{font-family:var(--display);font-style:italic;font-size:1.15em;color:var(--gold-light)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+
+  .hero-foot{
+    position:absolute;left:var(--pad);right:var(--pad);bottom:28px;
+    display:flex;justify-content:space-between;align-items:center;gap:20px;
+    font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);
+    text-shadow:0 1px 14px rgba(0,0,0,.9);
+  }
+  .scroll-cue{display:inline-flex;align-items:center;gap:12px;color:var(--gold)}
+  .scroll-cue i{
+    position:relative;width:1px;height:34px;overflow:hidden;
+    background:linear-gradient(180deg,rgba(200,163,90,.35),transparent);
+  }
+  .scroll-cue i::after{
+    content:"";position:absolute;top:-100%;left:0;width:1px;height:100%;
+    background:linear-gradient(180deg,transparent,#fff);
+    animation:drop 2.2s cubic-bezier(.6,0,.2,1) infinite;
+  }
+  @keyframes drop{0%{top:-100%}70%,100%{top:100%}}
+
+  /* ---------- marquee ---------- */
+  .marquee{
+    position:relative;z-index:2;overflow:hidden;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    background:rgba(10,9,7,.72);
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+    padding:22px 0;
+  }
+  .marquee-track{display:flex;align-items:center;gap:clamp(28px,4vw,64px);width:max-content;will-change:transform}
+  .marquee-item{
+    font-family:var(--display);font-weight:400;
+    font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:.12em;text-transform:uppercase;
+    color:rgba(236,231,219,.78);white-space:nowrap;
+  }
+  .marquee-item--outline{color:transparent;-webkit-text-stroke:1px rgba(200,163,90,.55)}
+  .marquee-dot{
+    width:7px;height:7px;flex:none;transform:rotate(45deg);
+    background:var(--gold);box-shadow:0 0 14px rgba(200,163,90,.85);
+  }
+
+  /* ---------- sections ---------- */
+  .section{position:relative;z-index:2;max-width:1440px;margin:0 auto;padding:clamp(90px,14vh,160px) var(--pad)}
+  .kicker{
+    display:inline-flex;align-items:center;gap:14px;margin-bottom:26px;
+    font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);
+  }
+  .kicker::before{content:"";width:36px;height:1px;background:var(--gold);opacity:.7}
+  h2{
+    margin:0 0 22px;font-family:var(--display);font-weight:400;
+    font-size:clamp(2.4rem,5.4vw,4.6rem);line-height:1.02;letter-spacing:.005em;
+    max-width:20ch;
+  }
+  h2 em{
+    font-style:italic;
+    background:linear-gradient(100deg,#f6e7c4,#c8a35a 55%,#9a7a3c);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .lead{
+    margin:0 0 8px;max-width:44ch;color:var(--muted);
+    font-size:clamp(.98rem,1.15vw,1.08rem);line-height:1.8;letter-spacing:.02em;
+  }
+
+  .reveal{
+    opacity:0;transform:translateY(34px);
+    transition:opacity 1s cubic-bezier(.2,.8,.2,1), transform 1s cubic-bezier(.2,.8,.2,1);
+    transition-delay:calc(var(--i,0) * 90ms);
+  }
+  .reveal.in{opacity:1;transform:none}
+
+  /* heritage */
+  .split{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(24px,5vw,80px);align-items:end}
+  .stats{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    margin-top:clamp(48px,8vh,96px);border-top:1px solid var(--line);
+  }
+  .stat{padding:34px clamp(16px,2.4vw,36px) 0;border-left:1px solid var(--line)}
+  .stat:first-child{border-left:0;padding-left:0}
+  .stat-num{
+    display:block;font-family:var(--display);font-weight:400;
+    font-size:clamp(3rem,6vw,5rem);line-height:1;letter-spacing:-.01em;
+    background:linear-gradient(100deg,#f6e7c4,#d0ab68 50%,#957437);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .stat-num small{font-size:.32em;letter-spacing:.08em;margin-left:6px;vertical-align:baseline;font-family:var(--sans);font-weight:300;color:var(--gold);-webkit-text-fill-color:var(--gold)}
+  .stat-label{display:block;margin:14px 0 12px;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+  .stat p{margin:0;max-width:26ch;color:var(--muted);font-size:.92rem;line-height:1.7}
+
+  /* image band */
+  .band{
+    position:relative;z-index:2;margin:0;overflow:hidden;
+    height:clamp(360px,62vh,560px);
+    display:grid;place-items:center;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    background:#070706;
+  }
+  .band-bg{
+    position:absolute;inset:-18% 0;z-index:0;will-change:transform;
+    background:url('assets/band_interior.jpg') 50% 52%/cover no-repeat;
+    filter:saturate(.82) contrast(1.06) brightness(.7) sepia(.18);
+  }
+  .band::after{
+    content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:
+      radial-gradient(72% 80% at 50% 50%, rgba(6,6,5,.48) 0%, rgba(6,6,5,.3) 55%, rgba(6,6,5,.58) 100%),
+      linear-gradient(180deg, rgba(6,6,5,.88) 0%, rgba(6,6,5,.25) 32%, rgba(6,6,5,.25) 68%, rgba(6,6,5,.9) 100%);
+  }
+  .band blockquote{position:relative;z-index:2;margin:0;padding:0 var(--pad);max-width:1040px;text-align:center}
+  .band p{
+    margin:0 0 24px;font-family:var(--display);font-weight:400;font-style:italic;
+    font-size:clamp(2rem,5vw,4.2rem);line-height:1.08;letter-spacing:.005em;
+    color:var(--gold-light);text-shadow:0 6px 44px rgba(0,0,0,.9);
+  }
+  .band p em{color:var(--gold);font-style:italic}
+  .band cite{
+    display:inline-flex;align-items:center;gap:14px;font-style:normal;
+    font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);
+    text-shadow:0 2px 16px rgba(0,0,0,.9);
+  }
+  .band cite::before,.band cite::after{content:"";width:34px;height:1px;background:rgba(200,163,90,.6)}
+
+  /* collection */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px);margin-top:clamp(44px,7vh,80px)}
+  .card{
+    position:relative;display:flex;flex-direction:column;min-height:460px;overflow:hidden;
+    padding:clamp(26px,3vw,44px);
+    border:1px solid var(--line);
+    background:linear-gradient(165deg, rgba(24,21,16,.78), rgba(9,8,7,.88));
+    transition:transform .6s cubic-bezier(.2,.8,.2,1), border-color .5s ease, box-shadow .6s ease;
+  }
+  .card-bg{
+    position:absolute;inset:0;z-index:0;
+    background-size:cover;background-repeat:no-repeat;background-position:50% 55%;
+    opacity:.55;filter:saturate(.85) contrast(1.06);
+    transform:scale(1.05);
+    transition:opacity .7s ease, transform 1.2s cubic-bezier(.2,.8,.2,1);
+    will-change:transform;
+  }
+  .card::after{
+    content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:linear-gradient(180deg, rgba(6,6,5,.18) 0%, rgba(6,6,5,.4) 26%, rgba(6,6,5,.86) 52%, rgba(6,6,5,.985) 100%);
+  }
+  .card::before{
+    content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+    background:radial-gradient(60% 45% at 82% 0%, rgba(200,163,90,.22), transparent 70%);
+    opacity:0;transition:opacity .6s ease;
+  }
+  .cards .card:hover{
+    transform:translateY(-10px);
+    border-color:rgba(200,163,90,.55);
+    box-shadow:0 34px 74px -32px rgba(0,0,0,.92), inset 0 0 0 1px rgba(200,163,90,.1);
+  }
+  .card:hover::before{opacity:1}
+  .card:hover .card-bg{opacity:.78;transform:scale(1.13)}
+  .card-top,.card-name,.card-text,.card-foot{position:relative;z-index:2}
+  .card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:clamp(60px,10vh,110px)}
+  .card-index{font-size:11px;letter-spacing:.34em;color:var(--gold);text-shadow:0 1px 12px rgba(0,0,0,.9)}
+  .card-badge{
+    padding:7px 12px;border:1px solid rgba(200,163,90,.35);font-size:10px;letter-spacing:.28em;
+    text-transform:uppercase;color:#cfc8b8;background:rgba(8,7,6,.55);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  }
+  .card-name{margin:0 0 14px;font-family:var(--display);font-weight:400;font-size:clamp(2.3rem,3.4vw,3.1rem);line-height:1;letter-spacing:.02em}
+  .card-text{margin:0 0 34px;max-width:30ch;color:#b0a996;font-size:.95rem;line-height:1.7}
+  .card-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:auto;padding-top:20px;border-top:1px solid var(--line)}
+  .card-price{font-size:12px;letter-spacing:.14em;color:var(--text)}
+  .card-price span{display:block;margin-bottom:6px;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+  .card-link{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);
+    text-decoration:none;transition:gap .35s ease;
+  }
+  .card:hover .card-link{gap:14px}
+
+  /* craft */
+  .craft-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:start}
+  .craft-main{position:sticky;top:120px}
+  .craft-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .craft-list li{
+    display:flex;gap:24px;padding:26px 0;border-bottom:1px solid var(--line);
+    transition:padding-left .5s ease, border-color .5s ease;
+  }
+  .craft-list li:hover{padding-left:10px;border-bottom-color:rgba(200,163,90,.5)}
+  .craft-list .num{flex:none;padding-top:5px;font-family:var(--display);font-size:1rem;letter-spacing:.1em;color:var(--gold)}
+  .craft-list h3{margin:0 0 8px;font-family:var(--display);font-weight:500;font-size:clamp(1.45rem,2vw,1.85rem);letter-spacing:.02em}
+  .craft-list p{margin:0;max-width:42ch;color:var(--muted);font-size:.93rem;line-height:1.7}
+
+  /* commission */
+  .cta{
+    display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;
+    padding-top:clamp(110px,18vh,200px);padding-bottom:clamp(110px,18vh,200px);
+  }
+  .cta-bg{
+    position:absolute;inset:0;z-index:0;pointer-events:none;
+    background:url('assets/cta_spectre.jpg') 50% 40%/cover no-repeat;
+    opacity:.4;filter:saturate(.72) contrast(1.06) brightness(.8);
+    -webkit-mask-image:radial-gradient(72% 82% at 50% 44%, #000 0%, rgba(0,0,0,.6) 55%, transparent 100%);
+    mask-image:radial-gradient(72% 82% at 50% 44%, #000 0%, rgba(0,0,0,.6) 55%, transparent 100%);
+  }
+  .cta::before{
+    content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:linear-gradient(180deg, rgba(6,6,5,.92) 0%, rgba(6,6,5,.5) 32%, rgba(6,6,5,.56) 68%, rgba(6,6,5,.95) 100%);
+  }
+  .cta-ghost{
+    position:absolute;inset:0;z-index:1;display:grid;place-items:center;pointer-events:none;
+    font-family:var(--display);font-weight:500;
+    font-size:clamp(6rem,18vw,15rem);letter-spacing:.08em;white-space:nowrap;
+    color:transparent;-webkit-text-stroke:1px rgba(200,163,90,.14);
+  }
+  .cta > *{position:relative;z-index:2}
+  .cta h2{margin-left:auto;margin-right:auto;max-width:22ch}
+  .cta .lead{margin-left:auto;margin-right:auto;text-align:center}
+  .cta .btn{margin-top:22px}
+
+  .footer{
+    position:relative;z-index:2;
+    display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;
+    padding:40px var(--pad) 46px;border-top:1px solid var(--line);
+    background:rgba(7,7,6,.62);
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+    font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);
+  }
+  .footer a{color:var(--muted);text-decoration:none;transition:color .3s ease}
+  .footer a:hover{color:var(--gold)}
+  .footer-links{display:flex;gap:26px;flex-wrap:wrap}
+  .footer-brand{font-family:var(--display);font-size:15px;letter-spacing:.3em;color:var(--gold-light)}
+
+  @media (max-width:980px){
+    .split,.craft-grid{grid-template-columns:1fr}
+    .craft-main{position:static}
+    .cards{grid-template-columns:1fr}
+    .card{min-height:420px}
+    .card-top{margin-bottom:56px}
+  }
+  @media (max-width:720px){
+    .nav-links{display:none}
+    .brand-name{font-size:15px;letter-spacing:.24em}
+    .stats{grid-template-columns:1fr}
+    .stat{border-left:0;padding:26px 0 0}
+    .stat + .stat{border-top:1px solid var(--line);margin-top:26px}
+    .hero-foot > span:last-child{display:none}
+    .card-foot{flex-direction:column;align-items:flex-start}
+    .band{height:clamp(300px,52vh,440px)}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:.001s !important;animation-iteration-count:1 !important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<div class="bg" aria-hidden="true">
+  <div class="bg-layer bg-photo" data-depth="0.06" data-scroll="0.10"></div>
+  <div class="bg-shade"></div>
+  <div class="bg-layer bg-glow" data-depth="0.10" data-scroll="0.14"></div>
+  <div class="bg-layer bg-beam" data-depth="0.18" data-scroll="0.10"></div>
+  <div class="bg-layer bg-lines" data-depth="0.08" data-scroll="0.12"></div>
+  <div class="bg-layer bg-ring" data-depth="0.22" data-scroll="0.16">
+    <div class="ring ring--a"></div>
+  </div>
+  <div class="bg-layer bg-ring" data-depth="0.34" data-scroll="0.12">
+    <div class="ring ring--b"></div>
+  </div>
+  <div class="bg-layer bg-dust" id="dust" data-depth="0.35" data-scroll="0.18"></div>
+  <div class="bg-vignette"></div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">
+    <span class="brand-mark">RR</span>
+    <span class="brand-name">Rolls-Royce</span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#heritage">Heritage</a>
+    <a href="#models">Collection</a>
+    <a href="#craft">Craft</a>
+  </nav>
+  <a class="btn btn--ghost" href="#commission">Commission</a>
+</header>
+
+<div id="wrap">
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-inner" data-scroll="0.25">
+        <p class="eyebrow fade-up" style="animation-delay:.15s">Goodwood · England · Est. 1904</p>
+        <h1 class="hero-title">
+          <span class="line"><span class="word">Rolls</span></span>
+          <span class="line"><span class="word word--gold">Royce</span></span>
+        </h1>
+        <p class="hero-sub fade-up" style="animation-delay:.55s">
+          An object of effortless power. A statement of <em>absolute calm</em>.
+          Strive for perfection in everything you do.
+        </p>
+        <div class="hero-actions fade-up" style="animation-delay:.72s">
+          <a class="btn btn--gold" href="#models">Explore the Collection</a>
+          <a class="btn btn--ghost" href="#heritage">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-foot">
+        <span>Strive for perfection in everything you do.</span>
+        <span class="scroll-cue"><i></i>Scroll</span>
+        <span>01 — 05</span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee">
+        <span class="marquee-item">Phantom</span><span class="marquee-dot"></span>
+        <span class="marquee-item marquee-item--outline">Ghost</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Spectre</span><span class="marquee-dot"></span>
+        <span class="marquee-item marquee-item--outline">Cullinan</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Bespoke</span><span class="marquee-dot"></span>
+        <span class="marquee-item marquee-item--outline">Coachbuild</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Phantom</span><span class="marquee-dot"></span>
+        <span class="marquee-item marquee-item--outline">Ghost</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Spectre</span><span class="marquee-dot"></span>
+        <span class="marquee-item marquee-item--outline">Cullinan</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Bespoke</span><span class="marquee-dot"></span>
+        <span class="marquee-item marquee-item--outline">Coachbuild</span><span class="marquee-dot"></span>
+      </div>
+    </div>
+
+    <!-- HERITAGE -->
+    <section class="section heritage" id="heritage">
+      <div class="split">
+        <div>
+          <span class="kicker reveal">02 — Heritage</span>
+          <h2 class="reveal" style="--i:1">A century of <em>silence</em>, engineered.</h2>
+        </div>
+        <p class="lead reveal" style="--i:2">
+          In 1904, Charles Rolls met Henry Royce over lunch in Manchester — and
+          the definition of luxury motoring changed for good. One chased speed,
+          the other perfection. Together, they built a marque that measures
+          excellence in decibels and details.
+        </p>
+      </div>
+      <div class="stats">
+        <div class="stat reveal" style="--i:1">
+          <span class="stat-num">1904</span>
+          <span class="stat-label">The year it began</span>
+          <p>A handshake in Manchester between Charles Rolls and Henry Royce.</p>
+        </div>
+        <div class="stat reveal" style="--i:2">
+          <span class="stat-num">6.75<small>L</small></span>
+          <span class="stat-label">Twin-turbo V12</span>
+          <p>Effortless power delivered in near-total silence.</p>
+        </div>
+        <div class="stat reveal" style="--i:3">
+          <span class="stat-num">12<small>CYL</small></span>
+          <span class="stat-label">Hand-assembled</span>
+          <p>Each engine is built twice — then one is set aside. Only the best remains.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMAGE BAND -->
+    <figure class="band">
+      <div class="band-bg" data-band="-0.12" aria-hidden="true"></div>
+      <blockquote class="reveal">
+        <p>“Strive for perfection in everything you do. Take the best that exists and <em>make it better</em>.”</p>
+        <cite>Sir Henry Royce</cite>
+      </blockquote>
+    </figure>
+
+    <!-- COLLECTION -->
+    <section class="section collection" id="models">
+      <span class="kicker reveal">03 — The Collection</span>
+      <h2 class="reveal" style="--i:1">Three ways to arrive <em>unannounced</em>.</h2>
+      <p class="lead reveal" style="--i:2">Every commission is a blank page. These are where most begin.</p>
+
+      <div class="cards">
+        <article class="card reveal" style="--i:1">
+          <div class="card-bg" style="background-image:url('assets/card_phantom.jpg');background-position:50% 56%" aria-hidden="true"></div>
+          <div class="card-top">
+            <span class="card-index">01</span>
+            <span class="card-badge">Flagship</span>
+          </div>
+          <h3 class="card-name">Phantom</h3>
+          <p class="card-text">The apex of the marque. A private sanctuary that arrives without announcement.</p>
+          <div class="card-foot">
+            <div class="card-price"><span>From</span>$460,000</div>
+            <a class="card-link" href="#commission">Configure →</a>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--i:2">
+          <div class="card-bg" style="background-image:url('assets/card_spectre.jpg');background-position:40% 62%" aria-hidden="true"></div>
+          <div class="card-top">
+            <span class="card-index">02</span>
+            <span class="card-badge">Electric</span>
+          </div>
+          <h3 class="card-name">Spectre</h3>
+          <p class="card-text">The first fully electric Rolls-Royce. Silence, amplified.</p>
+          <div class="card-foot">
+            <div class="card-price"><span>From</span>$420,000</div>
+            <a class="card-link" href="#commission">Configure →</a>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--i:3">
+          <div class="card-bg" style="background-image:url('assets/card_cullinan.jpg');background-position:44% 60%" aria-hidden="true"></div>
+          <div class="card-top">
+            <span class="card-index">03</span>
+            <span class="card-badge">All-Terrain</span>
+          </div>
+          <h3 class="card-name">Cullinan</h3>
+          <p class="card-text">Effortless everywhere. The marque's first all-terrain masterwork.</p>
+          <div class="card-foot">
+            <div class="card-price"><span>From</span>$390,000</div>
+            <a class="card-link" href="#commission">Configure →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CRAFT -->
+    <section class="section craft" id="craft">
+      <div class="craft-grid">
+        <div class="craft-main">
+          <span class="kicker reveal">04 — The Craft</span>
+          <h2 class="reveal" style="--i:1">Made by hand. <em>Finished by obsession.</em></h2>
+          <p class="lead reveal" style="--i:2">
+            No two commissions leave Goodwood alike. Paint matched to a memory,
+            veneers book-matched to a grain, and a cabin tuned until it falls
+            below the threshold of hearing.
+          </p>
+        </div>
+        <ul class="craft-list">
+          <li class="reveal" style="--i:1">
+            <span class="num">01</span>
+            <div>
+              <h3>Bespoke Atelier</h3>
+              <p>Colours mixed by eye, leathers selected by hand, and a dedicated designer beside you from first sketch to final stitch.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--i:2">
+            <span class="num">02</span>
+            <div>
+              <h3>Starlight Headliner</h3>
+              <p>1,340 fibre-optic stars hand-woven into the roof lining — a constellation arranged exactly as you wish.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--i:3">
+            <span class="num">03</span>
+            <div>
+              <h3>The Silent Cabin</h3>
+              <p>More than 130 kg of sound insulation compound a double-skinned floor into a room that falls quiet at speed.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--i:4">
+            <span class="num">04</span>
+            <div>
+              <h3>Coachbuild</h3>
+              <p>A blank canvas. A one-off body, built around your story, never repeated.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- COMMISSION -->
+    <section class="section cta" id="commission">
+      <div class="cta-bg" aria-hidden="true"></div>
+      <div class="cta-ghost" data-depth="0.10" aria-hidden="true">ROLLS-ROYCE</div>
+      <span class="kicker reveal">05 — Commission</span>
+      <h2 class="reveal" style="--i:1">Your coachbuild begins with a <em>conversation</em>.</h2>
+      <p class="lead reveal" style="--i:2">A private audience, at your pace, in person or from anywhere in the world.</p>
+      <a class="btn btn--gold reveal" style="--i:3" href="#top">Request an Audience</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="footer-brand">RR</span>
+    <span>© 2026 Rolls-Royce — A design concept · Imagery via Wikimedia Commons</span>
+    <div class="footer-links">
+      <a href="#top">Top</a>
+      <a href="#heritage">Heritage</a>
+      <a href="#models">Collection</a>
+      <a href="#craft">Craft</a>
+    </div>
+  </footer>
+</div>
+
+<script src="assets/lenis.min.js"></script>
+<script>
+(() => {
+  const doc = document;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const nav = doc.getElementById('nav');
+  const progress = doc.getElementById('progress');
+  const heroInner = doc.querySelector('.hero-inner');
+  const marquee = doc.getElementById('marquee');
+  const dust = doc.getElementById('dust');
+  const bands = [...doc.querySelectorAll('[data-band]')];
+
+  /* dust particles */
+  if (dust) {
+    const count = innerWidth < 720 ? 14 : 28;
+    for (let i = 0; i < count; i++) {
+      const s = doc.createElement('span');
+      const size = (Math.random() * 2.4 + 1.2).toFixed(2);
+      s.style.cssText =
+        'left:' + (Math.random() * 100).toFixed(2) + '%;' +
+        'top:' + (Math.random() * 100).toFixed(2) + '%;' +
+        'width:' + size + 'px;height:' + size + 'px;' +
+        'animation-duration:' + (Math.random() * 10 + 9).toFixed(1) + 's;' +
+        'animation-delay:' + (-Math.random() * 12).toFixed(1) + 's;' +
+        'opacity:' + (Math.random() * 0.55 + 0.25).toFixed(2);
+      dust.appendChild(s);
+    }
+  }
+
+  const plx = [...doc.querySelectorAll('[data-depth],[data-scroll]')].map(el => ({
+    el,
+    depth: parseFloat(el.dataset.depth || '0'),
+    scroll: parseFloat(el.dataset.scroll || '0')
+  }));
+
+  const anchors = [...doc.querySelectorAll('a[href^="#"]')].map(a => ({
+    a, id: a.getAttribute('href')
+  }));
+
+  /* reveal on scroll */
+  if (!reduce) {
+    const io = new IntersectionObserver(entries => {
+      for (const e of entries) {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      }
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    doc.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  } else {
+    doc.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+  }
+
+  /* smooth scrolling (Lenis) */
+  let lenis = null;
+  let vh = innerHeight;
+  let maxScroll = 1;
+  let marqueeHalf = 1;
+  let mx = 0, my = 0, smx = 0, smy = 0;
+
+  function measure() {
+    vh = innerHeight;
+    maxScroll = Math.max(1, doc.documentElement.scrollHeight - vh);
+    marqueeHalf = Math.max(1, marquee.scrollWidth / 2);
+  }
+
+  addEventListener('resize', measure, { passive: true });
+  addEventListener('load', measure);
+  if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(measure);
+  if ('ResizeObserver' in window) new ResizeObserver(measure).observe(doc.body);
+
+  addEventListener('pointermove', e => {
+    mx = (e.clientX / innerWidth - 0.5) * 2;
+    my = (e.clientY / innerHeight - 0.5) * 2;
+  }, { passive: true });
+
+  if (!reduce && window.Lenis) {
+    lenis = new window.Lenis({
+      lerp: 0.1,
+      wheelMultiplier: 1.05,
+      touchMultiplier: 1.6,
+      smoothWheel: true
+    });
+  }
+
+  function update() {
+    const current = window.scrollY || window.pageYOffset || 0;
+
+    nav.classList.toggle('is-scrolled', current > 30);
+    if (!reduce) {
+      progress.style.transform = 'scaleX(' + Math.min(1, current / maxScroll).toFixed(4) + ')';
+    }
+
+    if (reduce) return;
+
+    smx += (mx - smx) * 0.06;
+    smy += (my - smy) * 0.06;
+
+    const s = Math.min(current, vh * 1.2);
+    for (const p of plx) {
+      const x = -smx * p.depth * 90;
+      const y = -smy * p.depth * 90 + s * p.scroll;
+      p.el.style.transform = 'translate3d(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px,0)';
+    }
+
+    if (heroInner) {
+      const f = Math.min(1, current / (vh * 0.88));
+      heroInner.style.opacity = (1 - f).toFixed(3);
+      heroInner.style.visibility = f >= 1 ? 'hidden' : 'visible';
+    }
+
+    marquee.style.transform = 'translate3d(' + (-((current * 0.55) % marqueeHalf)).toFixed(2) + 'px,0,0)';
+
+    for (const b of bands) {
+      const r = b.parentElement.getBoundingClientRect();
+      const off = r.top + r.height / 2 - vh / 2;
+      b.style.transform = 'translate3d(0,' + (off * parseFloat(b.dataset.band || '-0.12')).toFixed(2) + 'px,0)';
+    }
+  }
+
+  function frame(time) {
+    if (lenis) lenis.raf(time);
+    update();
+    requestAnimationFrame(frame);
+  }
+
+  for (const { a, id } of anchors) {
+    a.addEventListener('click', ev => {
+      if (id.length < 2) return;
+      let el;
+      try { el = doc.querySelector(id); } catch (err) { return; }
+      if (!el) return;
+      ev.preventDefault();
+      if (lenis) {
+        lenis.scrollTo(el, { offset: 0, duration: 1.4 });
+      } else {
+        el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  }
+
+  measure();
+
+  if (reduce) {
+    progress.style.display = 'none';
+    for (const b of bands) b.style.transform = 'none';
+  }
+
+  update();
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
