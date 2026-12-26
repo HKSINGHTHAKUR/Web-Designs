@@ -1,0 +1,93 @@
+[
+  {
+    "group": "Porsche 911 GT3 RS (992)",
+    "width": 3000,
+    "files": {
+      "gt3-hero-rear": "File:Porsche 911 GT3 RS 992 3.jpg",
+      "gt3-front-red": "File:Porsche 992 GT3 RS - 2026.jpg"
+    }
+  },
+  {
+    "group": "Porsche 911 GT3 RS (992)",
+    "width": 3600,
+    "files": {
+      "gt3-side": "File:Porsche 911 GT3 RS 992 4.jpg"
+    }
+  },
+  {
+    "group": "Porsche 911 GT3 RS (992)",
+    "width": 2400,
+    "files": {
+      "model-gt3rs": "File:Porsche 992 GT3 RS MYLE Festival 2025 DSC 9585 (cropped).jpg",
+      "gt3-wheel": "File:Porsche 911 GT3 RS, Auto 2025, Zurich (20251029-P1073693).jpg"
+    }
+  },
+  {
+    "group": "Porsche 911 Turbo S (992)",
+    "width": 2400,
+    "files": {
+      "model-turbo-s": "File:2025 Porsche 992 Turbo S coupes IAA 2025 DSC 1835.jpg"
+    }
+  },
+  {
+    "group": "Porsche Taycan Turbo S",
+    "width": 2400,
+    "files": {
+      "model-taycan": "File:Porsche Taycan Turbo S (48769974448).jpg"
+    }
+  },
+  {
+    "group": "Porsche 718 Cayman GT4 RS",
+    "width": 2400,
+    "files": {
+      "model-gt4rs": "File:Manthey Porsche GT4 RS, EMS 23, Essen (P1160647-RR).jpg"
+    }
+  },
+  {
+    "group": "Porsche Panamera Turbo S E-Hybrid Sport Turismo",
+    "width": 2400,
+    "files": {
+      "model-panamera": "File:Porsche 971 Panamera Turbo S E-Hybrid Sport Turismo Classic-Gala 2021 1X7A0234.jpg"
+    }
+  },
+  {
+    "group": "Porsche Macan Turbo Electric",
+    "width": 2400,
+    "files": {
+      "model-macan": "File:Porsche Macan (XAB) IMG 2425.jpg"
+    }
+  },
+  {
+    "group": "Cockpit",
+    "width": 2400,
+    "files": {
+      "cockpit-main": "File:P992 Cockpit.JPG"
+    }
+  },
+  {
+    "group": "Cockpit",
+    "width": 2200,
+    "files": {
+      "cockpit-red": "File:2025 Porsche 992 Turbo S convertible Auto Zuerich 2025 DSC 3592.jpg"
+    }
+  },
+  {
+    "group": "Motorsport heritage",
+    "width": 2200,
+    "files": {
+      "heritage-550": "File:Porsche 550 Spyder (1962) Solitude Revival 2022 1X7A0159.jpg",
+      "heritage-904": "File:Porsche 904; Bj. 1964 (2009-08-07 Sp).JPG",
+      "heritage-917": "File:Porsche 917-20, 70 Years Porsche Sports Car, Berlin (1X7A3908).jpg",
+      "heritage-956": "File:Porsche956WBrun19850802.jpg",
+      "heritage-962": "File:1988 Porsche 962 HCC23.jpg",
+      "heritage-919": "File:FIA WEC Porsche 919 hybrid and 911 RSR , GIMS 2014 (Ank Kumar) 02.jpg"
+    }
+  },
+  {
+    "group": "Motorsport heritage",
+    "width": 2400,
+    "files": {
+      "heritage-963": "File:2022 Porsche 963.jpg"
+    }
+  }
+]
