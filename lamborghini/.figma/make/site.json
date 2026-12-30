@@ -1,0 +1,18 @@
+{
+  "title": "Lamborghini — The Art of Aggression",
+  "description": "An independent cinematic exhibition of Lamborghini design, engineering, cockpit craft and heritage — featuring Revuelto, Temerario and Urus SE.",
+  "language": "en",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "/favicon.png"
+  },
+  "openGraph": {
+    "image": "/og-cover.jpg"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
