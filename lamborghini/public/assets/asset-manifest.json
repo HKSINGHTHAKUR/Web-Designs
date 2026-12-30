@@ -1,0 +1,1280 @@
+{
+  "site": "Lamborghini — The Art of Aggression",
+  "generated": "2026-12-29",
+  "notice": "Independent automotive design concept. Not affiliated with, sponsored by, or endorsed by Automobili Lamborghini S.p.A.",
+  "summary": {
+    "imageSets": 26,
+    "imageFiles": 120,
+    "totalImageBytes": 8824122,
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "photographs": 23,
+    "cutouts": 3
+  },
+  "images": [
+    {
+      "name": "hero-revuelto",
+      "kind": "photograph",
+      "original": {
+        "width": 3133,
+        "height": 2350
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/hero-revuelto-640.avif",
+          "bytes": 14911
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/hero-revuelto-1280.avif",
+          "bytes": 39567
+        },
+        {
+          "format": "avif",
+          "width": 2400,
+          "path": "/assets/images/hero-revuelto-2400.avif",
+          "bytes": 98489
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/hero-revuelto-640.webp",
+          "bytes": 22398
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/hero-revuelto-1280.webp",
+          "bytes": 60472
+        },
+        {
+          "format": "webp",
+          "width": 2400,
+          "path": "/assets/images/hero-revuelto-2400.webp",
+          "bytes": 138574
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Revuelto Opera Unica 001",
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_Opera_Unica_001.jpg",
+        "changes": "Resized, colour-graded, encoded to AVIF/WebP; cut-out version isolated for the atelier."
+      }
+    },
+    {
+      "name": "finale-revuelto",
+      "kind": "photograph",
+      "original": {
+        "width": 3226,
+        "height": 2419
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/finale-revuelto-640.avif",
+          "bytes": 15437
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/finale-revuelto-1280.avif",
+          "bytes": 40217
+        },
+        {
+          "format": "avif",
+          "width": 2400,
+          "path": "/assets/images/finale-revuelto-2400.avif",
+          "bytes": 99620
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/finale-revuelto-640.webp",
+          "bytes": 24696
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/finale-revuelto-1280.webp",
+          "bytes": 64350
+        },
+        {
+          "format": "webp",
+          "width": 2400,
+          "path": "/assets/images/finale-revuelto-2400.webp",
+          "bytes": 149218
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Revuelto Opera Unica 002 (cropped)",
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_Opera_Unica_002_(cropped).jpg",
+        "changes": "Resized and encoded to AVIF/WebP; used as a masked finale plate."
+      }
+    },
+    {
+      "name": "revuelto-stage",
+      "kind": "photograph",
+      "original": {
+        "width": 2380,
+        "height": 1300
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/revuelto-stage-640.avif",
+          "bytes": 11667
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/revuelto-stage-1280.avif",
+          "bytes": 31269
+        },
+        {
+          "format": "avif",
+          "width": 1920,
+          "path": "/assets/images/revuelto-stage-1920.avif",
+          "bytes": 57404
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/revuelto-stage-640.webp",
+          "bytes": 20420
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/revuelto-stage-1280.webp",
+          "bytes": 51294
+        },
+        {
+          "format": "webp",
+          "width": 1920,
+          "path": "/assets/images/revuelto-stage-1920.webp",
+          "bytes": 88236
+        }
+      ],
+      "credit": {
+        "title": "2023 Lamborghini Revuelto Rear",
+        "author": "MrWalkr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Lamborghini_Revuelto_Rear.jpg",
+        "changes": "Resized, colour-graded, encoded to AVIF/WebP; cut-out version isolated for the atelier."
+      }
+    },
+    {
+      "name": "temerario-stage",
+      "kind": "photograph",
+      "original": {
+        "width": 3840,
+        "height": 2583
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/temerario-stage-640.avif",
+          "bytes": 39049
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/temerario-stage-1280.avif",
+          "bytes": 121872
+        },
+        {
+          "format": "avif",
+          "width": 2400,
+          "path": "/assets/images/temerario-stage-2400.avif",
+          "bytes": 366130
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/temerario-stage-640.webp",
+          "bytes": 58704
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/temerario-stage-1280.webp",
+          "bytes": 225964
+        },
+        {
+          "format": "webp",
+          "width": 2400,
+          "path": "/assets/images/temerario-stage-2400.webp",
+          "bytes": 711226
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Temerario MYLE Festival 2025 DSC 9743",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Temerario_MYLE_Festival_2025_DSC_9743.jpg",
+        "changes": "Resized, colour-graded and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "temerario-rear",
+      "kind": "photograph",
+      "original": {
+        "width": 3840,
+        "height": 2064
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/temerario-rear-640.avif",
+          "bytes": 30563
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/temerario-rear-1280.avif",
+          "bytes": 86908
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/temerario-rear-640.webp",
+          "bytes": 40474
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/temerario-rear-1280.webp",
+          "bytes": 147944
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Temerario MYLE Festival 2025 DSC 9744",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Temerario_MYLE_Festival_2025_DSC_9744.jpg",
+        "changes": "Resized and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "urus-se-stage",
+      "kind": "photograph",
+      "original": {
+        "width": 3584,
+        "height": 2834
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/urus-se-stage-640.avif",
+          "bytes": 24356
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/urus-se-stage-1280.avif",
+          "bytes": 68504
+        },
+        {
+          "format": "avif",
+          "width": 2400,
+          "path": "/assets/images/urus-se-stage-2400.avif",
+          "bytes": 156424
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/urus-se-stage-640.webp",
+          "bytes": 44468
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/urus-se-stage-1280.webp",
+          "bytes": 124074
+        },
+        {
+          "format": "webp",
+          "width": 2400,
+          "path": "/assets/images/urus-se-stage-2400.webp",
+          "bytes": 266274
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Urus SE 2025 2",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_2025_2.jpg",
+        "changes": "Resized, colour-graded and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "urus-se-orange",
+      "kind": "photograph",
+      "original": {
+        "width": 3840,
+        "height": 2055
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/urus-se-orange-640.avif",
+          "bytes": 20606
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/urus-se-orange-1280.avif",
+          "bytes": 68615
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/urus-se-orange-640.webp",
+          "bytes": 38934
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/urus-se-orange-1280.webp",
+          "bytes": 128812
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Urus SE 2025 3",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_2025_3.jpg",
+        "changes": "Resized and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "revuelto-yellow",
+      "kind": "photograph",
+      "original": {
+        "width": 3840,
+        "height": 2733
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/revuelto-yellow-640.avif",
+          "bytes": 14230
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/revuelto-yellow-1280.avif",
+          "bytes": 37365
+        },
+        {
+          "format": "avif",
+          "width": 2400,
+          "path": "/assets/images/revuelto-yellow-2400.avif",
+          "bytes": 94342
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/revuelto-yellow-640.webp",
+          "bytes": 22792
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/revuelto-yellow-1280.webp",
+          "bytes": 60724
+        },
+        {
+          "format": "webp",
+          "width": 2400,
+          "path": "/assets/images/revuelto-yellow-2400.webp",
+          "bytes": 153950
+        }
+      ],
+      "credit": {
+        "title": "2024 Lamborghini Revuelto 7",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Lamborghini_Revuelto_7.jpg",
+        "changes": "Resized, encoded to AVIF/WebP; cut-out version isolated for the atelier and colour studies."
+      }
+    },
+    {
+      "name": "revuelto-black",
+      "kind": "photograph",
+      "original": {
+        "width": 3576,
+        "height": 1729
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/revuelto-black-640.avif",
+          "bytes": 20740
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/revuelto-black-1280.avif",
+          "bytes": 78391
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/revuelto-black-640.webp",
+          "bytes": 40360
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/revuelto-black-1280.webp",
+          "bytes": 150134
+        }
+      ],
+      "credit": {
+        "title": "Black Lamborghini Revuelto LC25",
+        "author": "MrWalkr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Lamborghini_Revuelto_LC25.jpg",
+        "changes": "Resized, colour-graded and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "aventador-svj",
+      "kind": "photograph",
+      "original": {
+        "width": 3840,
+        "height": 2008
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/aventador-svj-640.avif",
+          "bytes": 20890
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/aventador-svj-1280.avif",
+          "bytes": 41116
+        },
+        {
+          "format": "avif",
+          "width": 1920,
+          "path": "/assets/images/aventador-svj-1920.avif",
+          "bytes": 65859
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/aventador-svj-640.webp",
+          "bytes": 19790
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/aventador-svj-1280.webp",
+          "bytes": 52056
+        },
+        {
+          "format": "webp",
+          "width": 1920,
+          "path": "/assets/images/aventador-svj-1920.webp",
+          "bytes": 90768
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Aventador SVJ, Paris Motor Show 2018, IMG 0656",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ,_Paris_Motor_Show_2018,_IMG_0656.jpg",
+        "changes": "Resized, colour-graded and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "heritage-miura",
+      "kind": "photograph",
+      "original": {
+        "width": 1600,
+        "height": 1200
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/heritage-miura-640.avif",
+          "bytes": 9241
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/heritage-miura-1280.avif",
+          "bytes": 28597
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/heritage-miura-640.webp",
+          "bytes": 14166
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/heritage-miura-1280.webp",
+          "bytes": 43638
+        }
+      ],
+      "credit": {
+        "title": "1966 Lamborghini Miura P400 (4445525383)",
+        "author": "Davide Oliva",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966_Lamborghini_Miura_P400_(4445525383).jpg",
+        "changes": "Cropped, resized, colour-graded and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "heritage-countach",
+      "kind": "photograph",
+      "original": {
+        "width": 1600,
+        "height": 1067
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/heritage-countach-640.avif",
+          "bytes": 8386
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/heritage-countach-1280.avif",
+          "bytes": 27635
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/heritage-countach-640.webp",
+          "bytes": 12416
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/heritage-countach-1280.webp",
+          "bytes": 44430
+        }
+      ],
+      "credit": {
+        "title": "DSC03425-Lamborghini Countach-Artcurial-Le Mans Classic",
+        "author": "Y.Leclercq",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC03425-Lamborghini_Countach-Artcurial-Le_Mans_Classic.jpg",
+        "changes": "Cropped, resized, colour-graded and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "heritage-diablo",
+      "kind": "photograph",
+      "original": {
+        "width": 1280,
+        "height": 712
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/heritage-diablo-640.avif",
+          "bytes": 11829
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/heritage-diablo-1280.avif",
+          "bytes": 35187
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/heritage-diablo-640.webp",
+          "bytes": 18758
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/heritage-diablo-1280.webp",
+          "bytes": 54124
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Diablo SV Monaco",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo_SV_Monaco.jpg",
+        "changes": "Resized, encoded to AVIF/WebP and graded per era in the interface."
+      }
+    },
+    {
+      "name": "heritage-murcielago",
+      "kind": "photograph",
+      "original": {
+        "width": 1280,
+        "height": 804
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/heritage-murcielago-640.avif",
+          "bytes": 28598
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/heritage-murcielago-1280.avif",
+          "bytes": 114754
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/heritage-murcielago-640.webp",
+          "bytes": 51748
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/heritage-murcielago-1280.webp",
+          "bytes": 216432
+        }
+      ],
+      "credit": {
+        "title": "2007 Lamborghini Murcielago 7",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Lamborghini_Murcielago_7.jpg",
+        "changes": "Resized, encoded to AVIF/WebP and graded per era in the interface."
+      }
+    },
+    {
+      "name": "heritage-350gt",
+      "kind": "photograph",
+      "original": {
+        "width": 1600,
+        "height": 1037
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/heritage-350gt-640.avif",
+          "bytes": 21295
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/heritage-350gt-1280.avif",
+          "bytes": 77447
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/heritage-350gt-640.webp",
+          "bytes": 39540
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/heritage-350gt-1280.webp",
+          "bytes": 158454
+        }
+      ],
+      "credit": {
+        "title": "ATMS 13 - Lamborghini",
+        "author": "Herranderssvensson",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ATMS_13_-_Lamborghini.jpg",
+        "changes": "Resized and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "cockpit-wide",
+      "kind": "photograph",
+      "original": {
+        "width": 2560,
+        "height": 1102
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/cockpit-wide-640.avif",
+          "bytes": 10776
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/cockpit-wide-1280.avif",
+          "bytes": 31420
+        },
+        {
+          "format": "avif",
+          "width": 2400,
+          "path": "/assets/images/cockpit-wide-2400.avif",
+          "bytes": 79023
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/cockpit-wide-640.webp",
+          "bytes": 22278
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/cockpit-wide-1280.webp",
+          "bytes": 60368
+        },
+        {
+          "format": "webp",
+          "width": 2400,
+          "path": "/assets/images/cockpit-wide-2400.webp",
+          "bytes": 136948
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Revuelto intérieur 01",
+        "author": "Y.Leclercq",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_int%C3%A9rieur_01.jpg",
+        "changes": "Cropped to remove the show-floor background, resized, encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "cockpit-dark",
+      "kind": "photograph",
+      "original": {
+        "width": 1600,
+        "height": 1068
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/cockpit-dark-640.avif",
+          "bytes": 15798
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/cockpit-dark-1280.avif",
+          "bytes": 52112
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/cockpit-dark-640.webp",
+          "bytes": 29698
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/cockpit-dark-1280.webp",
+          "bytes": 101756
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Revuelto Auto Zuerich 2023 1X7A1364",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_Auto_Zuerich_2023_1X7A1364.jpg",
+        "changes": "Resized, encoded to AVIF/WebP; used for interior detail crops."
+      }
+    },
+    {
+      "name": "engine-revuelto",
+      "kind": "photograph",
+      "original": {
+        "width": 1276,
+        "height": 1462
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 800,
+          "path": "/assets/images/engine-revuelto-800.avif",
+          "bytes": 51391
+        },
+        {
+          "format": "avif",
+          "width": 1600,
+          "path": "/assets/images/engine-revuelto-1600.avif",
+          "bytes": 162655
+        },
+        {
+          "format": "webp",
+          "width": 800,
+          "path": "/assets/images/engine-revuelto-800.webp",
+          "bytes": 101328
+        },
+        {
+          "format": "webp",
+          "width": 1600,
+          "path": "/assets/images/engine-revuelto-1600.webp",
+          "bytes": 307748
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Revuelto (rear view) at EV LIFE KOBE 2026",
+        "author": "Aos.1905",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_(rear_view)_at_EV_LIFE_KOBE_2026.jpg",
+        "changes": "Resized, encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "aero-wing",
+      "kind": "photograph",
+      "original": {
+        "width": 1600,
+        "height": 1200
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/aero-wing-640.avif",
+          "bytes": 9870
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/aero-wing-1280.avif",
+          "bytes": 30237
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/aero-wing-640.webp",
+          "bytes": 15208
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/aero-wing-1280.webp",
+          "bytes": 44592
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Revuelto (2024) (53620872937)",
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_(2024)_(53620872937).jpg",
+        "changes": "Resized, colour-graded and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "carbon-sesto",
+      "kind": "photograph",
+      "original": {
+        "width": 1600,
+        "height": 1060
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/carbon-sesto-640.avif",
+          "bytes": 10105
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/carbon-sesto-1280.avif",
+          "bytes": 30120
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/carbon-sesto-640.webp",
+          "bytes": 19106
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/carbon-sesto-1280.webp",
+          "bytes": 68078
+        }
+      ],
+      "credit": {
+        "title": "Fuel (22448892217)",
+        "author": "Rob Oo from NL",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fuel_(22448892217).jpg",
+        "changes": "Resized, colour-graded and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "wheel-carbon",
+      "kind": "photograph",
+      "original": {
+        "width": 1600,
+        "height": 1200
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/wheel-carbon-640.avif",
+          "bytes": 25958
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/wheel-carbon-1280.avif",
+          "bytes": 121170
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/wheel-carbon-640.webp",
+          "bytes": 58382
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/wheel-carbon-1280.webp",
+          "bytes": 268452
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Sesto Elemento wheel",
+        "author": "pelican-actor",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Sesto_Elemento_wheel.jpg",
+        "changes": "Resized, colour-graded and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "miura-chassis",
+      "kind": "photograph",
+      "original": {
+        "width": 1600,
+        "height": 1067
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/miura-chassis-640.avif",
+          "bytes": 16578
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/miura-chassis-1280.avif",
+          "bytes": 70853
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/miura-chassis-640.webp",
+          "bytes": 26054
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/miura-chassis-1280.webp",
+          "bytes": 124476
+        }
+      ],
+      "credit": {
+        "title": "1965 Turin Salon Miura Chassis -1",
+        "author": "Miuragirl (original uploader, English Wikipedia)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1965_Turin_Salon_Miura_Chassis_-1.jpg",
+        "changes": "Resized and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "revuelto-sill",
+      "kind": "photograph",
+      "original": {
+        "width": 1600,
+        "height": 1200
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 640,
+          "path": "/assets/images/revuelto-sill-640.avif",
+          "bytes": 9153
+        },
+        {
+          "format": "avif",
+          "width": 1280,
+          "path": "/assets/images/revuelto-sill-1280.avif",
+          "bytes": 30774
+        },
+        {
+          "format": "webp",
+          "width": 640,
+          "path": "/assets/images/revuelto-sill-640.webp",
+          "bytes": 15760
+        },
+        {
+          "format": "webp",
+          "width": 1280,
+          "path": "/assets/images/revuelto-sill-1280.webp",
+          "bytes": 52774
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Revuelto (2024) (53622199935)",
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_(2024)_(53622199935).jpg",
+        "changes": "Resized, colour-graded and encoded to AVIF/WebP."
+      }
+    },
+    {
+      "name": "revuelto-cut-front",
+      "kind": "cutout",
+      "original": {
+        "width": 1475,
+        "height": 1049
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 800,
+          "path": "/assets/images/revuelto-cut-front-800.avif",
+          "bytes": 28916
+        },
+        {
+          "format": "avif",
+          "width": 1400,
+          "path": "/assets/images/revuelto-cut-front-1400.avif",
+          "bytes": 66151
+        },
+        {
+          "format": "webp",
+          "width": 800,
+          "path": "/assets/images/revuelto-cut-front-800.webp",
+          "bytes": 54542
+        },
+        {
+          "format": "webp",
+          "width": 1400,
+          "path": "/assets/images/revuelto-cut-front-1400.webp",
+          "bytes": 127500
+        }
+      ],
+      "credit": {
+        "title": "2024 Lamborghini Revuelto 7",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Lamborghini_Revuelto_7.jpg",
+        "changes": "Resized, encoded to AVIF/WebP; cut-out version isolated for the atelier and colour studies."
+      }
+    },
+    {
+      "name": "revuelto-cut-lit",
+      "kind": "cutout",
+      "original": {
+        "width": 1579,
+        "height": 738
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 800,
+          "path": "/assets/images/revuelto-cut-lit-800.avif",
+          "bytes": 28750
+        },
+        {
+          "format": "avif",
+          "width": 1400,
+          "path": "/assets/images/revuelto-cut-lit-1400.avif",
+          "bytes": 62928
+        },
+        {
+          "format": "webp",
+          "width": 800,
+          "path": "/assets/images/revuelto-cut-lit-800.webp",
+          "bytes": 53504
+        },
+        {
+          "format": "webp",
+          "width": 1400,
+          "path": "/assets/images/revuelto-cut-lit-1400.webp",
+          "bytes": 123262
+        }
+      ],
+      "credit": {
+        "title": "Lamborghini Revuelto Opera Unica 001",
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_Opera_Unica_001.jpg",
+        "changes": "Resized, colour-graded, encoded to AVIF/WebP; cut-out version isolated for the atelier."
+      }
+    },
+    {
+      "name": "revuelto-cut-rear",
+      "kind": "cutout",
+      "original": {
+        "width": 1756,
+        "height": 952
+      },
+      "renditions": [
+        {
+          "format": "avif",
+          "width": 800,
+          "path": "/assets/images/revuelto-cut-rear-800.avif",
+          "bytes": 27822
+        },
+        {
+          "format": "avif",
+          "width": 1400,
+          "path": "/assets/images/revuelto-cut-rear-1400.avif",
+          "bytes": 62894
+        },
+        {
+          "format": "webp",
+          "width": 800,
+          "path": "/assets/images/revuelto-cut-rear-800.webp",
+          "bytes": 58552
+        },
+        {
+          "format": "webp",
+          "width": 1400,
+          "path": "/assets/images/revuelto-cut-rear-1400.webp",
+          "bytes": 139980
+        }
+      ],
+      "credit": {
+        "title": "2023 Lamborghini Revuelto Rear",
+        "author": "MrWalkr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Lamborghini_Revuelto_Rear.jpg",
+        "changes": "Resized, colour-graded, encoded to AVIF/WebP; cut-out version isolated for the atelier."
+      }
+    }
+  ],
+  "otherAssets": [
+    {
+      "path": "/og-cover.jpg",
+      "note": "Social share cover derived from the hero photograph (Lamborghini Revuelto Opera Unica 001, CC0 1.0). Cropped, resized and exported as JPEG."
+    },
+    {
+      "path": "/favicon.png",
+      "note": "Custom concept mark drawn for this project. Not an official Lamborghini logo."
+    }
+  ],
+  "model": {
+    "title": "Free Lamborghini Revuelto",
+    "author": "ALIEEEN",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://sketchfab.com/3d-models/free-lamborghini-revuelto-cf52245eb68f48daa909c7ad2a8deaa3",
+    "changes": "Loaded unmodified inside the official Sketchfab viewer. Body, rim, caliper and interior accent materials are recoloured at runtime for the exhibition controls.",
+    "viewer": "Official Sketchfab Viewer API embed (lazy, click to load)",
+    "provider": "Sketchfab",
+    "apiScript": "https://static.sketchfab.com/api/sketchfab-viewer-1.12.1.js"
+  },
+  "technicalSources": [
+    {
+      "label": "Revuelto — official model page and technical data",
+      "url": "https://www.lamborghini.com/en-en/models/revuelto"
+    },
+    {
+      "label": "Revuelto — launch press release, 29 March 2023",
+      "url": "https://media.lamborghini.com/English/LATEST-NEWS/lamborghini-revuelto--the-first-super-sports-v12-hybrid-hpev/s/a6dcb265-98ec-4a32-8969-2c9b761901c1"
+    },
+    {
+      "label": "Temerario — official model page and technical data",
+      "url": "https://www.lamborghini.com/en-en/models/temerario-models/temerario"
+    },
+    {
+      "label": "Urus SE — official model page and technical data",
+      "url": "https://www.lamborghini.com/en-en/models/urus/urus-se"
+    },
+    {
+      "label": "Lamborghini Milestones — Miura, Countach, Diablo, Murciélago",
+      "url": "https://www.lamborghini.com/en-en/history/milestones"
+    },
+    {
+      "label": "Aventador SVJ — official technical specifications",
+      "url": "https://www.lamborghini.com/en-en/history/aventador-svj"
+    },
+    {
+      "label": "Revuelto digital brochure 2026 — brakes, dimensions, powertrain",
+      "url": "https://www.lamborghini.com/en-en/models/revuelto"
+    }
+  ],
+  "fonts": [
+    {
+      "name": "Big Shoulders Display",
+      "author": "Production Type",
+      "license": "SIL Open Font License 1.1",
+      "source": "https://fonts.google.com/specimen/Big+Shoulders+Display",
+      "delivery": "Self-hosted via @fontsource-variable packages"
+    },
+    {
+      "name": "Archivo",
+      "author": "Omnibus-Type",
+      "license": "SIL Open Font License 1.1",
+      "source": "https://fonts.google.com/specimen/Archivo",
+      "delivery": "Self-hosted via @fontsource-variable packages"
+    },
+    {
+      "name": "JetBrains Mono",
+      "author": "JetBrains",
+      "license": "SIL Open Font License 1.1",
+      "source": "https://fonts.google.com/specimen/JetBrains+Mono",
+      "delivery": "Self-hosted via @fontsource-variable packages"
+    }
+  ]
+}
